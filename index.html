@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Can — Frontend Geliştirici & Bilgisayar Mühendisliği Öğrencisi">
+  <title>Can — Portfolyo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">can<span class="dot">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#hakkimda">hakkımda</a></li>
+      <li><a href="#beceriler">beceriler</a></li>
+      <li><a href="#projeler">projeler</a></li>
+      <li><a href="#iletisim">iletişim</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menüyü aç">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-tag">Bilgisayar Mühendisliği — Son Sınıf</div>
+    <h1 class="hero-title">
+      Merhaba,<br>
+      Ben <span class="highlight">Can</span><span class="dot">.</span>
+    </h1>
+    <p class="hero-sub">Frontend geliştirici. Backend öğrencisi. Temiz kod, iyi tasarım, çalışan sistemler.</p>
+    <div class="hero-actions">
+      <a href="#projeler" class="btn btn-primary">Projelerimi gör</a>
+      <a href="#iletisim" class="btn btn-outline">İletişime geç</a>
+    </div>
+    <div class="hero-scroll">
+      <span>aşağı kaydır</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- HAKKIMDA -->
+  <section class="section" id="hakkimda">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label">01 — hakkımda</div>
+          <h2 class="section-title">Kod yazan,<br>sistem düşünen.</h2>
+        </div>
+        <div class="about-right">
+          <p>
+            Bilgisayar mühendisliği son sınıf öğrencisiyim. Frontend ağırlıklı web geliştirme
+            alanında çalışıyor, aynı zamanda Python ile backend ve kurumsal yazılım sistemleri
+            üzerine kendimi geliştiriyorum.
+          </p>
+          <p>
+            HTML, CSS, JavaScript ve React ile modern ve responsive arayüzler geliştiriyorum.
+            ERP sistemleri ve iş süreçleriyle ilgili deneyim sahibiyim. Öğrenmeye açık,
+            analitik düşünen ve ekip çalışmasına yatkın bir geliştiriciyim.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">4+</span>
+              <span class="stat-label">yıl kod deneyimi</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2</span>
+              <span class="stat-label">alan — frontend & backend</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">öğrenme isteği</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BECERİLER -->
+  <section class="section section-dark" id="beceriler">
+    <div class="container">
+      <div class="section-label light">02 — beceriler</div>
+      <h2 class="section-title light">Kullandığım<br>teknolojiler.</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">HTML & CSS</div>
+          <div class="skill-level">
+            <div class="skill-bar" style="--w: 90%"></div>
+          </div>
+          <div class="skill-tags">
+            <span>Semantic HTML</span>
+            <span>Flexbox</span>
+            <span>Grid</span>
+            <span>Responsive</span>
+            <span>Animasyon</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-level">
+            <div class="skill-bar" style="--w: 78%"></div>
+          </div>
+          <div class="skill-tags">
+            <span>ES6+</span>
+            <span>Async/Await</span>
+            <span>DOM</span>
+            <span>Fetch API</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">React</div>
+          <div class="skill-level">
+            <div class="skill-bar" style="--w: 68%"></div>
+          </div>
+          <div class="skill-tags">
+            <span>Hooks</span>
+            <span>useState</span>
+            <span>useEffect</span>
+            <span>React Router</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">Python & Backend</div>
+          <div class="skill-level">
+            <div class="skill-bar" style="--w: 65%"></div>
+          </div>
+          <div class="skill-tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>REST API</span>
+            <span>OOP</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">Kurumsal Sistemler</div>
+          <div class="skill-level">
+            <div class="skill-bar" style="--w: 60%"></div>
+          </div>
+          <div class="skill-tags">
+            <span>ERP</span>
+            <span>İş Süreçleri</span>
+            <span>Analiz</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">Araçlar</div>
+          <div class="skill-level">
+            <div class="skill-bar" style="--w: 75%"></div>
+          </div>
+          <div class="skill-tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+            <span>Figma</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJELER -->
+  <section class="section" id="projeler">
+    <div class="container">
+      <div class="section-label">03 — projeler</div>
+      <h2 class="section-title">Yaptıklarım.</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-content">
+            <h3 class="project-title">Portfolyo Sitesi</h3>
+            <p class="project-desc">
+              Vanilla HTML, CSS ve JavaScript ile sıfırdan geliştirdiğim kişisel portfolyo sitesi.
+              Scroll animasyonları, responsive tasarım ve GitHub Pages üzerinde canlı yayın.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <!-- ✏️ GitHub Pages aktif olunca linkleri güncelle -->
+              <a href="https://github.com/kullanici-adin/portfolyo-sitesi" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+              <a href="https://kullanici-adin.github.io/portfolyo-sitesi" target="_blank" rel="noopener" class="project-link">Canlı →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ✏️ PROJE 2 — kendi projen -->
+        <article class="project-card">
+          <div class="project-num">02</div>
+          <div class="project-content">
+            <h3 class="project-title">✏️ Proje Adı</h3>
+            <p class="project-desc">
+              ✏️ Projenin ne yaptığını, hangi sorunu çözdüğünü kısaca anlat. 2-3 cümle yeterli.
+            </p>
+            <div class="project-tech">
+              <span>React</span><span>✏️ teknoloji ekle</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ✏️ PROJE 3 — kendi projen -->
+        <article class="project-card">
+          <div class="project-num">03</div>
+          <div class="project-content">
+            <h3 class="project-title">✏️ Proje Adı</h3>
+            <p class="project-desc">
+              ✏️ Backend veya ERP ile ilgili bir proje varsa buraya ekleyebilirsin.
+            </p>
+            <div class="project-tech">
+              <span>Python</span><span>FastAPI</span><span>✏️ teknoloji ekle</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section class="section section-dark" id="iletisim">
+    <div class="container contact-container">
+      <div class="section-label light">04 — iletişim</div>
+      <h2 class="section-title light">Konuşalım.</h2>
+      <p class="contact-sub">
+        Staj fırsatı, proje iş birliği veya sadece merhaba demek için yazabilirsin.
+      </p>
+      <div class="contact-links">
+
+        <!-- ✏️ Gerçek emailini yaz -->
+        <a href="mailto:emailin@gmail.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          emailin@gmail.com
+        </a>
+
+        <!-- ✏️ GitHub kullanıcı adını yaz -->
+        <a href="https://github.com/kullanici-adin" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-icon">⌥</span>
+          github / kullanici-adin
+        </a>
+
+        <!-- ✏️ LinkedIn kullanıcı adını yaz -->
+        <a href="https://linkedin.com/in/kullanici-adin" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-icon">◎</span>
+          linkedin / kullanici-adin
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© 2025 Can — Tüm hakları saklıdır.</span>
+    <span>Konya, Türkiye</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
